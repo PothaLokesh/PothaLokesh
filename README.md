@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=200&section=header&text=Lokesh%20Potha&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20%26%20Full%20Stack%20Developer&descAlignY=60&descSize=18" width="100%" />
+
 
 <a href="https://github.com/PothaLokesh">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=4776E6&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Systems;Full+Stack+Development;Exploring+AI+Engineering;Always+Learning+and+Building" alt="Typing SVG" />
